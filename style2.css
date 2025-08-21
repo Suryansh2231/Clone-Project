@@ -28,7 +28,7 @@ body{
     padding-right: 10px;
 }
 
-
+/* second section starts here  */
 
 #hero{
     min-height: 500px;
@@ -219,12 +219,14 @@ p{
 /* body-footer */
 .body-foot{
     height: 500px;
+    display: flex;
+    float: left;
 }
 .body-foot-heading{
     color: black;
     margin: 50px 100px;
+    text-align: center;
     font-weight: bold;
-    width: 300px;
     font-size: 36px;
 }
 .body-foot-img{
@@ -237,6 +239,8 @@ p{
     margin-left: 100px;
     float: left;
 }
+
+
 .btn-explore{
     height: 40px;
     width: 25%;
