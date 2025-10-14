@@ -4,467 +4,419 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Clone Project</title>
+
+    <!-- Bootstrap CSS -->
     <link
       rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css"
     />
-    <link rel="stylesheet" href="style1.css" />
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
     />
-    <script
-      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
-      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
-      crossorigin="anonymous"
-    ></script>
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.min.js"
-      integrity="sha384-RuyvpeZCxMJCqVUGFI0Do1mQrods/hhxYlcVfGPOfQtPJh0JCw12tUAZ/Mv10S7D"
-      crossorigin="anonymous"
-    ></script>
+    <link rel="stylesheet" href="style.css" />
   </head>
-  <body>
 
+  <body>
+    <!-- Navbar Section -->
     <section id="hero-section">
       <nav class="navbar navbar-expand-lg fixed-top bg-secondary">
-        <a href="" class="navbar-brand"
-          ><i class="topic-icon bi bi-front"></i>Topic</a
-        >
-         <i class="user bi bi-person-circle"></i>
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarTogglerDemo01"
-          aria-controls="navbarTogglerDemo01"
-          aria-expanded="false"
-          aria-label="Toggle navigation"
-        >
-          <div>
-            <span class="toggler navbar-toggler-icon"></span>
-          </div>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
-          <ul class="navbar-nav">
-            <li class="nav-item">
-              <a class="nav-anchor nav-link" href="">HOME</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-anchor nav-link" href="#body">BROWSE TOPICS</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-anchor nav-link" href="#working">HOW IT WORKS</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-anchor nav-link" href="#body-footer">FAQS</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-anchor nav-link" href="#footer">CONTACT</a>
-            </li>
-          </ul>
-          <div class="dropdown">
-            <a
-              class="nav-anchor btn border-0"
-              href="#"
-              role="button"
-              data-bs-toggle="dropdown"
-              aria-expanded="false"
-              >PAGES
-              <i class="bi bi-chevron-down"></i>
-            </a>
-            <ul class="dropdown-menu">
-              <li><a class="dropdown-item" href="#">TOPICS LISTING</a></li>
-              <li><a class="dropdown-item" href="#">CONTACT FORM</a></li>
+        <div class="container">
+          <a href="#" class="navbar-brand text-black">
+            <i class="bi bi-front"></i> Topic
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarTogglerDemo01"
+            aria-controls="navbarTogglerDemo01"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link text-white" href="#">HOME</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white" href="#body">BROWSE TOPICS</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white" href="#working">HOW IT WORKS</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white" href="#body-footer">FAQS</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white" href="#footer">CONTACT</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle text-white"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  PAGES
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">TOPICS LISTING</a></li>
+                  <li><a class="dropdown-item" href="#">CONTACT FORM</a></li>
+                </ul>
+              </li>
             </ul>
+            <i class="bi bi-person-circle fs-4 ms-3 text-white"></i>
           </div>
         </div>
       </nav>
     </section>
-    
-    <hr />
- 
-      <section id="hero">
-      <div class="mid">
+
+    <!-- Hero Section -->
+    <section id="hero" class="pt-5 mt-5 text-center">
+      <div class="container">
         <h1>Discover. Learn. Enjoy.</h1>
-        <h4>platform for creatives around the world</h4>
-      </div> 
-      <div class="box container-fluid">
-        <form class=" form d-flex" role="search">
-          <i class="glass bi bi-search"></i>
+        <h4>Platform for creatives around the world</h4>
+
+        <form class="d-flex justify-content-center mt-4" role="search">
+          <i class="bi bi-search fs-5 me-2 mt-2"></i>
           <input
-            class="form-control"
+            class="form-control w-50"
             type="search"
             placeholder="Design, Code, Marketing, Finance ..."
-            aria-label="search"
+            aria-label="Search"
           />
-          <button class="sub-btn btn-outline-success" type="submit">
+          <button class="btn btn-outline-success ms-2" type="submit">
             Search
           </button>
         </form>
-      </div> 
-    </section> 
+      </div>
+    </section>
 
+    <hr />
 
-    <!-- this is the third section start  -->
-      <section>
-      <div class="bottom">
-        <div class="small card col-sm-12 col-md-6 col-lg-6 col-12">
-          <div class="card-body">
-            <h3 class="card-title">Web Design</h3>
-            <p class="card-text">
-              When you search for free CSS templates, you will notice that
-              TemplateMo is one of the best websites.
-            </p>
-            <img
-              src="https://templatemo.com/templates/templatemo_590_topic_listing/images/topics/undraw_Remote_design_team_re_urdx.png"
-              class="card-img-top"
-              alt="..."
-            />
+    <!-- Cards Section -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="card h-100">
+              <div class="card-body">
+                <h3 class="card-title">Web Design</h3>
+                <p class="card-text">
+                  When you search for free CSS templates, you will notice that
+                  TemplateMo is one of the best websites.
+                </p>
+              </div>
+              <img
+                src="https://templatemo.com/templates/templatemo_590_topic_listing/images/topics/undraw_Remote_design_team_re_urdx.png"
+                class="card-img-bottom"
+                alt="Web Design"
+              />
+            </div>
           </div>
-        </div>
-        <div class="big card col-sm-12 col-md-6 col-lg-6 col-12">
-          <div class="card-body">
-            <h3 class="card-title">Finance</h3>
-            <p class="card-text">
-              Topic Listing Temlate includes homepage, listing page, detail
-              page, and contact page. You can feel freeto edit and adapt for
-              your CMS requirements.
-            </p>
-            <a href="#" class="a-btn btn btn-lg">Learn More</a>
-            <p class="share">
-              Share:
-              <i class="share-icon bi bi-twitter"></i>
-              <i class="share-icon bi bi-pinterest"></i>
-              <i class="share-icon bi bi-facebook"></i>
-              <i class="bookmark bi bi-bookmark"></i>
-            </p>
+
+          <div class="col-md-6">
+            <div class="card h-100 text-center">
+              <div class="card-body">
+                <h3 class="card-title">Finance</h3>
+                <p class="card-text">
+                  Topic Listing Template includes homepage, listing page, detail
+                  page, and contact page. You can feel free to edit and adapt
+                  for your CMS requirements.
+                </p>
+                <a href="#" class="btn btn-primary mb-3">Learn More</a>
+                <p>
+                  Share:
+                  <i class="bi bi-twitter mx-1"></i>
+                  <i class="bi bi-pinterest mx-1"></i>
+                  <i class="bi bi-facebook mx-1"></i>
+                  <i class="bi bi-bookmark mx-1"></i>
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </div>
-    </section>  
+    </section>
 
-     <!-- <section id="body">
-      <div class="components">
+    <!-- Browse Topics -->
+    <section id="body" class="py-5 bg-light">
+      <div class="container text-center">
         <h2>Browse Topics</h2>
-        <div class="anchor-div">
-          <a class="anchor" href="#">Design</a>
-          <a class="anchor" href="#">Marketing</a>
-          <a class="anchor" href="#">Finance</a>
-          <a class="anchor" href="#">Music</a>
-          <a class="anchor" href="#">Education</a>
+        <div class="m-5">
+          <a class="mx-5 fs-5 text-decoration-none" href="#">Design</a>
+          <a class="mx-5 fs-5 text-decoration-none" href="#">Marketing</a>
+          <a class="mx-5 fs-5 text-decoration-none" href="#">Finance</a>
+          <a class="mx-5 fs-5 text-decoration-none" href="#">Music</a>
+          <a class="mx-5 fs-5 text-decoration-none" href="#">Education</a>
         </div>
-        <div class="images">
-          <div class="img-card card col-sm-12 col-md-4 col-lg-4 col-12">
-            <div class="card-body">
-              <h5 class="card-title">Web Design</h5>
-              <p class="card-text">
-                Some quick example text to build on the card title and make up
-                the bulk of the card's content.
-              </p>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100">
+              <div class="card-body">
+                <h5 class="card-title">Web Design</h5>
+                <p class="card-text">
+                  Some quick example text to build on the card title.
+                </p>
+              </div>
+              <img
+                src="https://templatemo.com/templates/templatemo_590_topic_listing/images/topics/undraw_Remote_design_team_re_urdx.png"
+                class="card-img-bottom"
+                alt="Web Design"
+              />
             </div>
-            <img
-              src="https://templatemo.com/templates/templatemo_590_topic_listing/images/topics/undraw_Remote_design_team_re_urdx.png"
-              class="card-img-top"
-              alt="..."
-            />
           </div>
-          <div class="img-card card col-sm-12 col-md-4 col-lg-4 col-12">
-            <div class="card-body">
-              <h5 class="card-title">Graphic</h5>
-              <p class="card-text">
-                Some quick example text to build on the Graphic and make up the
-                bulk of the card's content.
-              </p>
+          <div class="col-md-4">
+            <div class="card h-100">
+              <div class="card-body">
+                <h5 class="card-title">Graphic</h5>
+                <p class="card-text">
+                  Some quick example text to build on the Graphic card.
+                </p>
+              </div>
+              <img
+                src="https://templatemo.com/templates/templatemo_590_topic_listing/images/topics/undraw_Redesign_feedback_re_jvm0.png"
+                class="card-img-bottom"
+                alt="Graphic Design"
+              />
             </div>
-            <img
-              src="https://templatemo.com/templates/templatemo_590_topic_listing/images/topics/undraw_Redesign_feedback_re_jvm0.png"
-              class="card-img-top"
-              alt="..."
-            />
           </div>
-          <div class="img-card card col-sm-12 col-md-4 col-lg-4 col-12">
-            <div class="card-body">
-              <h5 class="card-title">Logo Design</h5>
-              <p class="card-text">
-                Some quick example text to build on the card title and make up
-                the bulk of the card's content.
-              </p>
+          <div class="col-md-4">
+            <div class="card h-100">
+              <div class="card-body">
+                <h5 class="card-title">Logo Design</h5>
+                <p class="card-text">
+                  Some quick example text to build on the card title.
+                </p>
+              </div>
+              <img
+                src="https://templatemo.com/templates/templatemo_590_topic_listing/images/topics/colleagues-working-cozy-office-medium-shot.png"
+                class="card-img-bottom"
+                alt="Logo Design"
+              />
             </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it Works -->
+    <section id="working" class="text-center bg-dark text-light">
+      <div class="img-container">
+        <div class="container">
+          <h1 class="mt-xl-5">How does it work?</h1>
+          <div class="mt-4">
+            <h3 class="ms-5">Search your favourite topic</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+          </div>
+          <div class="mt-4">
+            <h3>Bookmark & Keep it for yourself</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+          </div>
+          <div class="mt-4">
+            <h3>Read and Enjoy</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+          </div>
+          <div>
+            <h2>Want to learn more</h2>
+            <button
+              type="button"
+              class="border border-3 rounded-4 btn btn-outline-light btn-lg mt-4"
+            >
+              Check out Youtube
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQs -->
+    <section id="body-footer" class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-4 fw-bolder">Frequently Asked Questions</h2>
+        <div class="row align-items-center">
+          <div class="col-md-6">
             <img
+              src="https://templatemo.com/templates/templatemo_590_topic_listing/images/faq_graphic.jpg"
+              alt="FAQ graphic"
               class="img-fluid"
-              src="https://templatemo.com/templates/templatemo_590_topic_listing/images/topics/colleagues-working-cozy-office-medium-shot.png"
-              class="card-img-top"
-              alt="..."
             />
           </div>
+          <div class="col-md-6">
+            <div class="accordion" id="accordionExample">
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button fs-5"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseOne"
+                    aria-expanded="true"
+                    aria-controls="collapseOne"
+                  >
+                    What is Topic Listing?
+                  </button>
+                </h2>
+                <div
+                  id="collapseOne"
+                  class="accordion-collapse collapse show"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    Topic Listing is free Bootstrap 5 CSS template. You are not
+                    allowed to redistribute this template on any other template
+                    collection website without our permission. Please contact
+                    TemplateMo for more detail. Thank you.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed fs-5"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseTwo"
+                    aria-expanded="false"
+                    aria-controls="collapseTwo"
+                  >
+                    How to find a topic?
+                  </button>
+                </h2>
+                <div
+                  id="collapseTwo"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    You can search on Google with keywords such as templatemo
+                    portfolio, templatemo one-page layouts, photography, digital
+                    marketing, etc.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed fs-5"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseThree"
+                    aria-expanded="false"
+                    aria-controls="collapseThree"
+                  >
+                    Does it need to be paid?
+                  </button>
+                </h2>
+                <div
+                  id="collapseThree"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    You can modify any of this with custom CSS or overriding our
+                    default variables. It's also worth noting that just about
+                    any HTML can go within the .accordion-body, though the
+                    transition does limit overflow.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
-    </section>  -->
-<!-- 
-    <section id="working">
-      <div class="body-bottom">
-        <h1 class="body-heading">How does it works?</h1>
-        <div class="parts">
-          <h3>Search your favourite topic</h3>
-          <p>
-            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Magnam,
-            ex! Ab fuga ratione aperiam, qui dignissimos sit fugiat veniam aut
-            exercitationem praesentium incidunt illum a, nulla optio, odio
-            dolorum facilis.
-          </p>
-        </div>
-        <div class="parts">
-          <h3>Bookmark & Keep it for yourself</h3>
-          <p>
-            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Magnam,
-            ex! Ab fuga ratione aperiam, qui dignissimos sit fugiat veniam aut
-            exercitationem praesentium incidunt illum a, nulla optio, odio
-            dolorum facilis.
-          </p>
-        </div>
-        <div class="parts">
-          <h3>Read and Enjoy</h3>
-          <p>
-            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Magnam,
-            ex! Ab fuga ratione aperiam, qui dignissimos sit fugiat veniam aut
-            exercitationem praesentium incidunt illum a, nulla optio, odio
-            dolorum facilis.
-          </p>
-        </div>
-        <div class="link">
-          <h3>Want to learn more?</h3>
-          <button type="button" class="link-btn btn btn-outline-light btn-lg">
-            Check out Youtube
-          </button>
-        </div>
-      </div>
-    </section>  -->
-<!-- 
-    <section id="body-footer">
-        <h2 class="body-foot-heading">Frequently Asked Questions</h2>
-          <div class="body-foot">
-        <div class="body-foot-img col-sm-12 col-md-6 col-lg-6 col-12">
-          <img
-            class="thinker"
-            src="https://templatemo.com/templates/templatemo_590_topic_listing/images/faq_graphic.jpg"
-            alt=""
-          />
-        </div>
-        <div class="accrordion-container">
-        <div
-          class="accordion col-sm-12 col-md-6 col-lg-6 col-12"
-          id="accordionExample"
-        >
-          <div class="accordion-item">
-            <h2 class="accordion-header">
-              <button
-                class="accordion-button fs-4 text-black"
-                type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#collapseOne"
-                aria-expanded="true"
-                aria-controls="collapseOne"
-              >
-                What is Topic Listing?
-              </button>
-            </h2>
-            <div
-              id="collapseOne"
-              class="accordion-collapse collapse show"
-              data-bs-parent="#accordionExample"
-            >
-              <div class="accordion-body">
-                <strong>This is the first item’s accordion body.</strong> It is
-                shown by default, until the collapse plugin adds the appropriate
-                classes that we use to style each element. These classes control
-                the overall appearance, as well as the showing and hiding via
-                CSS transitions. You can modify any of this with custom CSS or
-                overriding our default variables. 
-              </div>
-            </div>
-          </div>
-          <div class="accordion-item">
-            <h2 class="accordion-header">
-              <button
-                class="accordion-button fs-4 text-black collapsed"
-                type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#collapseTwo"
-                aria-expanded="false"
-                aria-controls="collapseTwo"
-              >
-                How to find a topic?
-              </button>
-            </h2>
-            <div
-              id="collapseTwo"
-              class="accordion-collapse collapse"
-              data-bs-parent="#accordionExample"
-            >
-              <div class="accordion-body">
-                <strong>This is the second item’s accordion body.</strong> It is
-                hidden by default, until the collapse plugin adds the
-                appropriate classes that we use to style each element. These
-                classes control the overall appearance, as well as the showing
-                and hiding via CSS transitions. You can modify any of this with
-                custom CSS or overriding our default variables.
-              </div>
-            </div>
-          </div>
-          <div class="accordion-item">
-            <h2 class="accordion-header">
-              <button
-                class="accordion-button fs-4 text-black collapsed"
-                type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#collapseThree"
-                aria-expanded="false"
-                aria-controls="collapseThree"
-              >
-                Does it need to paid?
-              </button>
-            </h2>
-            <div
-              id="collapseThree"
-              class="accordion-collapse collapse"
-              data-bs-parent="#accordionExample"
-            >
-              <div class="accordion-body">
-                <strong>This is the third item’s accordion body.</strong> It is
-                hidden by default, until the collapse plugin adds the
-                appropriate classes that we use to style each element. These
-                classes control the overall appearance, as well as the showing
-                and hiding via CSS transitions. You can modify any of this with
-                custom CSS or overriding our default variables.
-              </div>
-            </div>
-          </div>
-          </div>
-        </div>
-    </section>  -->
+    </section>
 
-
-    <!-- This is footer contact  -->
-     <!-- <section id="footer-contact">
-      <div class="footer-components">
-        <h1 class="footer-heading">Get In touch</h1>
-        <div class="row">
-          <div class="footer-card col-sm-12 col-md-4 col-lg-3 col-12">
+    <!-- Footer Contact -->
+    <section id="footer-contact" class="py-5 bg-light">
+      <div class="container">
+        <h1 class="text-center mb-5 fw-bolder">Get In Touch</h1>
+        <div class="row g-4">
+          <div class="col-md-3">
             <img
-              class="footer-img"
               src="https://media.istockphoto.com/id/1267755526/photo/hot-summer-day-in-the-east-bay.jpg?s=612x612&w=0&k=20&c=pZ4dYnZTwCutrUaprOJjsKMJEdiS0FgAAhDWPlyD0-Q="
-              alt=""
+              class="img-fluid rounded"
+              alt="San Francisco"
             />
           </div>
-          <div
-            class="card-elements card col-sm-12 col-md-4 col-lg-4 col-12 mt-5 mx-5 pb-4"
-          >
-            <div class="card-body">
-              <h5 class="card-title">Head office</h5>
-              <p class="card-text">
+
+          <div class="col-md-4">
+            <div class="ps-4 h-100">
+              <h4 class="fw-bolder">Head Office</h4>
+              <p class="fs-5">
                 Bay St &, Larkin St, San Francisco, CA 94109, United States
               </p>
-              <hr />
-              <p>
-                Phone
-                <a href="#" class="card-link card-element-link">305-240-9671</a>
-              </p>
-              <p>
-                Email<a href="#" class="card-link card-element-link"
-                  >info@company.com</a
-                >
-              </p>
+              <p class="fs-5">Phone: <a href="#">305-240-9671</a></p>
+              <p class="fs-5">Email: <a href="#">info@company.com</a></p>
             </div>
           </div>
-          <div
-            class="card-elements card col-sm-12 col-md-4 col-lg-4 col-12 mt-5 mx-3"
-          >
-            <div class="card-body">
-              <h5 class="card-title">Dubai office</h5>
-              <p class="card-text">
+
+          <div class="col-md-4">
+            <div class="ps-3 h-100">
+              <h4 class="fw-bolder">Dubai Office</h4>
+              <p class="fs-5">
                 Burj Park, Downtown Dubai, United Arab Emirates
               </p>
-              <hr />
-              <p>
-                Phone<a href="#" class="card-link card-element-link"
-                  >110-220-3400</a
-                >
-              </p>
-              <p>
-                Email<a href="#" class="card-link card-element-link"
-                  >info@company.com</a
-                >
-              </p>
+              <p class="fs-5">Phone: <a href="#">110-220-3400</a></p>
+              <p class="fs-5">Email: <a href="#">info@company.com</a></p>
             </div>
           </div>
         </div>
       </div>
-    </section>  -->
+    </section>
 
-
-
-    <!-- This is footer section -->
-    <!-- <section id="footer">
-      <div class="footer-element">
-        <h2 class="footer-element-heading">
-          <i class="topic-icon bi bi-front"></i>Topic
-        </h2>
+    <!-- Footer -->
+    <footer id="footer" class="bg-secondary text-light py-5">
+      <div class="container">
         <div class="row">
-          <div class="footer-element-card col-sm-12 col-md-4 col-lg-3 col-12">
-            <div class="card-body">
-              <h5 class="footer-title card-title">Resourses</h5>
-              <a href="#hero-section" class="card-link footer-element-link"
-                >Home</a
-              >
-              <a href="#working" class="card-link footer-element-link"
-                >How it works</a
-              >
-              <a href="#body-footer" class="card-link footer-element-link"
-                >FAQs</a
-              >
-              <a href="#footer" class="card-link footer-element-link"
-                >Contact</a
-              >
-            </div>
+          <div class="col-md-4 mb-3">
+            <h2><i class="bi bi-front"></i> Topic</h2>
+            <p>Copyright © 2048 Topic Listing Center. All rights reserved.</p>
+            <p>Design: <a href="#" class="text-light">TemplateMo</a></p>
           </div>
-          <div class="footer-element-card col-sm-12 col-md-4 col-lg-3 col-12">
-            <div class="card-body">
-              <h5 class="footer-title card-title">Information</h5>
-              <a href="#" class="card-link footer-element-link">305-240-9671</a>
-              <a href="#" class="card-link footer-element-link"
-                >Info@company.com</a
-              >
-            </div>
+
+          <div class="col-md-4 mb-3">
+            <h5>Resources</h5>
+            <a href="#hero-section" class="d-block text-light">Home</a>
+            <a href="#working" class="d-block text-light">How it works</a>
+            <a href="#body-footer" class="d-block text-light">FAQs</a>
+            <a href="#footer" class="d-block text-light">Contact</a>
           </div>
-          <div class="footer-element-card col-sm-12 col-md-4 col-lg-3 col-12">
-            <div class="card-body">
-              <div class="dropdown">
-                <button
-                  class="btn btn-secondary dropdown-toggle"
-                  type="button"
-                  data-bs-toggle="dropdown"
-                  aria-expanded="false"
-                >
-                  English
-                </button>
-                <ul class="dropdown-lang dropdown-menu">
-                  <li><a class="dropdown-item" href="#">Thai</a></li>
-                  <li><a class="dropdown-item" href="#">Myanmar</a></li>
-                  <li><a class="dropdown-item" href="#">Arabic</a></li>
-                </ul>
-              </div>
-              <p class="footer-desc">
-                Copyright © 2048 Topic Listing Center. All rights reserved.
-              </p>
-              <p class="footer-desc">
-                Design: <a href="#" class="design-link card-link">TemlateMo</a>
-              </p>
+
+          <div class="col-md-4">
+            <h5>Language</h5>
+            <div class="dropdown mb-3">
+              <button
+                class="btn btn-outline-light dropdown-toggle"
+                type="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                English
+              </button>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Thai</a></li>
+                <li><a class="dropdown-item" href="#">Myanmar</a></li>
+                <li><a class="dropdown-item" href="#">Arabic</a></li>
+              </ul>
             </div>
+            <p>Phone: 305-240-9671</p>
+            <p>Email: info@company.com</p>
           </div>
         </div>
       </div>
-      <div class="footer-bottom"></div>
-    </section>   -->
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"></script>
   </body>
 </html>
