@@ -1,0 +1,299 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+  color: #212529;
+  line-height: 1.6;
+}
+
+/*  NAVBAR  */
+.navbar {
+  background-image: linear-gradient(15deg, #13547a 0%, #80d0c7 100%);
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.navbar-brand {
+  font-size: 2rem;
+  color: #000000e6;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.nav-links a {
+  color: #fff;
+  margin-left: 2rem;
+  text-decoration: none;
+  font-size: 1.3rem;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #000000e6;
+}
+
+.user {
+  font-size: 2rem;
+  color: #fff;
+  display: none;
+}
+
+/*  HERO SECTION  */
+#hero {
+  background-image: linear-gradient(15deg, #13547a 0%, #80d0c7 100%);
+  padding: 6rem 1rem;
+  text-align: center;
+  color: #fff;
+}
+
+#hero h1 {
+  font-size: 4rem;
+  font-weight: 700;
+}
+
+#hero h4 {
+  color: #13547a;
+  display: inline-block;
+  font-size: 1.5rem;
+}
+
+.form{
+    padding-top: 1rem;
+}
+ .glass{
+    font-size: 20px;
+    padding-top: 15px;
+    padding-left: 20px;
+ }
+.form-control{
+    font-size: 1.3rem;
+    border: none;
+    padding-left: 15px;
+
+}
+.sub-btn{
+    height: 3.5rem;
+    width: 9rem;
+    border-radius: 30px;
+    font-size: 20px;
+    background-color: #80D0C7;
+    border: none;
+    color: #ffffff;
+}
+
+/* .form-control {
+  border: none;
+  outline: none;
+  font-size: 1.1rem;
+  flex: 1;
+  padding: 0.8rem;
+  background-color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  margin-top: 1rem;
+  height: 4rem;
+}
+
+.sub-btn {
+  height: 3rem;
+  width: 9rem;
+  border-radius: 30px;
+  font-size: 1rem;
+  border: none;
+  background-color: #80d0c7;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+} */
+
+.sub-btn:hover {
+  background-color: #13547a;
+}
+
+.bottom {
+  background-color: #80d0c7;
+  border-bottom-right-radius: 70px;
+  border-bottom-left-radius: 70px;
+  padding: 5rem 2rem;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.small,
+.big {
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.small {
+  width: 20rem;
+  background-color: #fff;
+}
+
+.big {
+  width: 30rem;
+  background-color: rgba(19, 84, 122, 0.9);
+  background-image: url("https://templatemo.com/templates/templatemo_590_topic_listing/images/businesswoman-using-tablet-analysis.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  padding: 2rem;
+}
+
+.share,
+.bookmark {
+  font-size: 1.5rem;
+  color: #fff;
+  margin-top: 1rem;
+}
+
+.a-btn {
+  background-color: #80d0c7;
+  border-radius: 30px;
+  color: #fff;
+  text-decoration: none;
+  padding: 0.6rem 1.2rem;
+  display: inline-block;
+  margin-top: 1rem;
+  transition: 0.3s;
+}
+
+.a-btn:hover {
+  background-color: #13547a;
+}
+
+.img-container {
+  background-image: url("colleagues-working-img.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  border: 6px solid transparent;
+  border-radius: 25px;
+  border-image: linear-gradient(
+    135deg, 
+    hsl(200, 70%, 45%, .8) 0%,   
+    hsl(170, 60%, 70%, .8) 100%  
+  );
+  overflow: hidden;
+  border-image-slice: fill 1;
+  height: 120vh;
+
+}
+
+
+/*  FOOTER  */
+.footer-components {
+  background-color: #f0f8ff;
+  padding: 5rem 2rem;
+  text-align: center;
+}
+
+.footer-heading {
+  font-size: 2rem;
+  color: #212529;
+  margin-bottom: 2rem;
+}
+
+.footer-card {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.footer-element-card {
+  width: 18%;
+  min-width: 200px;
+  border: none;
+  text-align: center;
+}
+
+.footer-title {
+  font-size: 1.3rem;
+  color: #13547a;
+  font-weight: 600;
+}
+
+.footer-desc {
+  font-size: 1rem;
+  color: #717275;
+  margin-top: 0.5rem;
+}
+
+.footer-bottom {
+  height: 10px;
+  background-color: #80d0c7;
+  margin-top: 2rem;
+}
+
+/*  RESPONSIVE DESIGN  */
+@media (max-width: 992px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .box {
+    width: 80%;
+  }
+
+  .bottom {
+    padding: 3rem 1rem;
+  }
+
+  #hero h1 {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .user {
+    display: inline-block;
+    margin-left: auto;
+  }
+
+  .small,
+  .big {
+    width: 90%;
+  }
+
+  .footer-element-card {
+    width: 45%;
+  }
+}
+
+@media (max-width: 480px) {
+  #hero h1 {
+    font-size: 2rem;
+  }
+
+  .footer-element-card {
+    width: 100%;
+  }
+
+  .box {
+    flex-direction: column;
+    border-radius: 20px;
+    padding: 1rem;
+  }
+
+  .sub-btn {
+    width: 100%;
+    margin-top: 1rem;
+  }
+}
